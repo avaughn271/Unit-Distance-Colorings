@@ -1,5 +1,4 @@
-The file ``girth5_chrom4.txt" contains 8 graphs, one on each line. These graphs have the following properties:
-
+The file ``girth5_chrom4.txt" contains 8 graphs, one on each line in graph6 format. They are canonically labeled using nauty's ``labelg" function and are sorted as strings. These graphs have the following properties:
 
 All of them are on 27 vertices with 51 edges.
 
