@@ -4,9 +4,9 @@ All of them are on 27 vertices with 51 edges and all of them have girth 5.
 
 ~/nauty2_9_3/countg  girth5_chrom4.txt  -n27 -e51 -g5
 
-All of them have chromatic number 4.
+All of them have chromatic number 4 and more-specifically all of them are 4-critical (meaning removing any edge results in chromatic number 3).
 
-All of them are 4-critical (meaning removing any edge results in chromatic number 3.)
+sage check_minimal.sage girth5_chrom4.txt 
 
 
 
