@@ -15,9 +15,12 @@ All of them have chromatic number 4 and more-specifically all of them are 4-crit
 
 All of them have exactly one proper subgraph that is dense.
 
-sage getDenseSubgraphs.sage
+-sage getDenseSubgraphs.sage
 
 Furthermore, it can checked using shortg that it is the same subgraph between all graphs.
 
+All graphs are formed by taking this core and a disjoint 5-cycle, and adding 5 edges between them.
+
+-sage pentagon_attach.sage
 
 nauty version 2.9.3 was used everywhere.
